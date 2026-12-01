@@ -1,0 +1,17 @@
+# Lean
+.lake/
+*.olean
+*.ilean
+
+# LaTeX
+tex/
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS
+.DS_Store
+Thumbs.db
